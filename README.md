@@ -4,15 +4,6 @@
 
 The project simulates a complete ecosystem with a mobile app for the driver, a backend server for the AI logic, and a web-based car console for map visualization.
 
----
-
-## 📸 Screenshots & Demo
-
-| Mobile App Dashboard | Car Console - Route Planned |
-| :---: | :---: |
-| `` | `` |
-
-*(Replace the placeholders above with actual screenshots of your application)*
 
 ---
 
