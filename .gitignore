@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Node.js / Expo
+node_modules/
+.expo/
+npm-debug.log
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig
+dist/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
