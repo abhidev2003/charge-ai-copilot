@@ -1,3 +1,10 @@
+NB: This app currently simulates data and is not the final version. Future updates will include an improved UI, integrated in-app map, Android Auto compatibility, and support for real-time data.
+
+Also plan on adding the option to host yourself as a charging station, booking options as well as an option to filter chargers by your needed type.
+
+
+
+
 # 🚗⚡ Charge-AI: Your EV Charging Co-pilot
 
 **Charge-AI** is a full-stack proof-of-concept application designed to eliminate "range anxiety" for Electric Vehicle (EV) drivers. It acts as an intelligent co-pilot, helping users plan trips by factoring in the vehicle's current range and the real-time availability of charging stations, suggesting optimal charging stops when necessary.
